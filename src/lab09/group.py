@@ -106,3 +106,7 @@ def update_student(path, fio, **fields):
             return True
 
     return False
+
+if __name__ == "__main__":
+    for r in list_students("data/lab09/students.csv", sort_by='gpa'):
+        print(' ', r['fio'], '|', r['group'], '|', r['gpa'])
